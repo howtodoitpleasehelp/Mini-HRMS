@@ -1,0 +1,383 @@
+/* ===================================
+   Payroll Table
+=================================== */
+
+.payroll-table {
+    margin-top: 30px;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .05);
+    background: #fff;
+}
+
+.payroll-table .card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8fafc;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 18px 24px;
+}
+
+.payroll-table .card-header h5 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+/* ===================================
+   Table
+=================================== */
+
+.payroll-table table {
+    margin: 0;
+}
+
+.payroll-table thead th {
+    background: #1f2937;
+    color: #fff;
+    font-size: .9rem;
+    font-weight: 600;
+    border: none;
+    white-space: nowrap;
+    padding: 15px;
+}
+
+.payroll-table tbody td {
+    padding: 16px 15px;
+    vertical-align: middle;
+    border-color: #eef2f7;
+}
+
+.payroll-table tbody tr {
+    transition: background .2s ease;
+}
+
+.payroll-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* ===================================
+   Currency
+=================================== */
+
+.payroll-table .text-end {
+    white-space: nowrap;
+}
+
+.payroll-table .text-success {
+    font-weight: 700 !important;
+}
+
+/* ===================================
+   Schedule Badge
+=================================== */
+
+.payroll-table .badge {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+/* ===================================
+   Action Buttons
+=================================== */
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.icon-btn {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all .2s ease;
+    font-size: 15px;
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.icon-btn:active {
+    transform: scale(.95);
+}
+
+/* ===================================
+   Empty State
+=================================== */
+
+.payroll-table tbody td[colspan] {
+    padding: 45px;
+    text-align: center;
+    color: #6b7280;
+    font-size: .95rem;
+}
+
+/* ===================================
+   Responsive
+=================================== */
+
+@media (max-width: 992px) {
+
+    .payroll-table thead th,
+    .payroll-table tbody td {
+        padding: 12px;
+        font-size: .9rem;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .payroll-table {
+        border-radius: 14px;
+    }
+
+    .icon-btn {
+        width: 36px;
+        height: 36px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .payroll-table .card-header {
+        padding: 16px 18px;
+    }
+
+    .payroll-table thead th,
+    .payroll-table tbody td {
+        padding: 10px;
+        font-size: .85rem;
+    }
+
+}
+
+/* ===================================
+   Payroll Page
+=================================== */
+
+.payroll-page {
+    background: #f8fafc;
+    min-height: calc(100vh - 75px);
+    padding: 24px;
+}
+
+/* ===================================
+   Container
+=================================== */
+
+.payroll-container {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.05);
+}
+
+/* ===================================
+   Header
+=================================== */
+
+.payroll-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.payroll-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.payroll-subtitle {
+    margin-top: 6px;
+    color: #6b7280;
+    font-size: .95rem;
+}
+
+/* ===================================
+   Filter Card
+=================================== */
+
+.payroll-filter-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,.05);
+}
+
+.payroll-filter-card .card-header {
+    background: #f8fafc;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 18px 24px;
+}
+
+.payroll-filter-card .card-header h4 {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.payroll-filter-card .card-body {
+    padding: 26px;
+}
+
+/* ===================================
+   Labels
+=================================== */
+
+.payroll-filter-card .form-label {
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+/* ===================================
+   Inputs
+=================================== */
+
+.payroll-filter-card .form-control,
+.payroll-filter-card .form-select {
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    padding: 10px 14px;
+    transition: all .2s ease;
+}
+
+.payroll-filter-card .form-control:hover,
+.payroll-filter-card .form-select:hover {
+    border-color: #9ca3af;
+}
+
+.payroll-filter-card .form-control:focus,
+.payroll-filter-card .form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 .2rem rgba(37,99,235,.15);
+}
+
+/* ===================================
+   Buttons
+=================================== */
+
+.payroll-filter-card .btn {
+    height: 44px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all .2s ease;
+}
+
+.payroll-filter-card .btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+}
+
+.payroll-filter-card .btn-success {
+    box-shadow: 0 6px 14px rgba(22,163,74,.18);
+}
+
+.payroll-filter-card .btn-primary {
+    box-shadow: 0 6px 14px rgba(37,99,235,.18);
+}
+
+/* ===================================
+   Loading
+=================================== */
+
+.payroll-loading {
+    text-align: center;
+    padding: 60px;
+    color: #6b7280;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* ===================================
+   Responsive
+=================================== */
+
+@media (max-width:992px){
+
+    .payroll-container{
+        padding:24px;
+    }
+
+    .payroll-title{
+        font-size:1.75rem;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .payroll-page{
+        padding:16px;
+    }
+
+    .payroll-container{
+        padding:20px;
+        border-radius:14px;
+    }
+
+    .payroll-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:12px;
+    }
+
+    .payroll-title{
+        font-size:1.5rem;
+    }
+
+    .payroll-subtitle{
+        font-size:.9rem;
+    }
+
+    .payroll-filter-card .card-body{
+        padding:20px;
+    }
+
+    .payroll-filter-card .btn{
+        width:100%;
+    }
+
+}
+
+@media (max-width:576px){
+
+    .payroll-page{
+        padding:10px;
+    }
+
+    .payroll-container{
+        padding:16px;
+        border-radius:12px;
+    }
+
+    .payroll-title{
+        font-size:1.3rem;
+    }
+
+}

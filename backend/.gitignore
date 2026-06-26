@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# SQLite database
+database.db
+
+# Environment variables
+.env
+
+# Flask instance folder (if used)
+instance/
+
+# Logs
+*.log

@@ -1,0 +1,224 @@
+/* ===================================
+   Dashboard Page
+=================================== */
+
+.dashboard-page {
+    min-height: calc(100vh - 75px);
+    background: #f8fafc;
+    padding: 24px;
+}
+
+/* ===================================
+   Dashboard Container
+=================================== */
+
+.dashboard-container {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .05);
+}
+
+/* ===================================
+   Header
+=================================== */
+
+.dashboard-header {
+    margin-bottom: 30px;
+}
+
+.dashboard-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.dashboard-subtitle {
+    margin-top: 6px;
+    color: #6b7280;
+    font-size: .95rem;
+}
+
+/* ===================================
+   Summary Cards
+=================================== */
+
+.dashboard-page .card {
+    height: 100%;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+    transition: all .25s ease;
+}
+
+.dashboard-page .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0,0,0,.08);
+}
+
+.dashboard-page .card-body {
+    padding: 24px;
+}
+
+.dashboard-page .card-title {
+    color: #6b7280;
+    font-size: .95rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.dashboard-page .card h2 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* ===================================
+   Summary Cards Layout
+=================================== */
+
+.summary-cards-row {
+    margin-bottom: 2rem;
+}
+
+/* Give every column breathing room */
+
+.summary-cards-row > [class*="col"] {
+    display: flex;
+}
+
+/* Make all cards equal height */
+
+.summary-cards-row .card {
+    width: 100%;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+
+    .summary-cards-row {
+        margin-bottom: 1.5rem;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .summary-cards-row {
+        margin-bottom: 1rem;
+    }
+
+}
+
+/* Colored left border */
+
+.border-primary {
+    border-left: 5px solid #2563eb !important;
+}
+
+.border-success {
+    border-left: 5px solid #16a34a !important;
+}
+
+.border-warning {
+    border-left: 5px solid #f59e0b !important;
+}
+
+.border-info {
+    border-left: 5px solid #0ea5e9 !important;
+}
+
+/* ===================================
+   Dashboard Sections
+=================================== */
+
+.dashboard-row {
+    margin-top: 2rem;
+}
+
+/* ===================================
+   Responsive
+=================================== */
+
+@media (max-width: 992px) {
+
+    .dashboard-page {
+        padding: 18px;
+    }
+
+    .dashboard-container {
+        padding: 24px;
+    }
+
+    .dashboard-title {
+        font-size: 1.75rem;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .dashboard-page {
+        padding: 15px;
+    }
+
+    .dashboard-container {
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .dashboard-header {
+        margin-bottom: 24px;
+    }
+
+    .dashboard-title {
+        font-size: 1.5rem;
+    }
+
+    .dashboard-subtitle {
+        font-size: .9rem;
+    }
+
+    .dashboard-page .card-body {
+        padding: 20px;
+    }
+
+    .dashboard-page .card h2 {
+        font-size: 1.7rem;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .dashboard-page {
+        padding: 10px;
+    }
+
+    .dashboard-container {
+        padding: 16px;
+        border-radius: 12px;
+    }
+
+    .dashboard-title {
+        font-size: 1.3rem;
+    }
+
+    .dashboard-page .card-body {
+        padding: 18px;
+    }
+
+    .dashboard-page .card-title {
+        font-size: .9rem;
+    }
+
+    .dashboard-page .card h2 {
+        font-size: 1.5rem;
+    }
+
+}

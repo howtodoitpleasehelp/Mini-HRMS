@@ -1,0 +1,140 @@
+/* ===================================
+   Login Page
+=================================== */
+
+.login-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    background:linear-gradient(135deg,#f8fafc,#eef4ff);
+}
+
+/* ===================================
+   Login Card
+=================================== */
+
+.login-card{
+    width:100%;
+    max-width:430px;
+    background:#fff;
+    border-radius:18px;
+    padding:38px;
+    border:1px solid #e5e7eb;
+    box-shadow:0 15px 40px rgba(15,23,42,.08);
+}
+
+/* ===================================
+   Header
+=================================== */
+
+.login-header{
+    text-align:center;
+    margin-bottom:32px;
+}
+
+.login-logo{
+    width:72px;
+    height:72px;
+    margin:auto;
+    margin-bottom:18px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+    color:#fff;
+    font-size:30px;
+    box-shadow:0 10px 24px rgba(37,99,235,.25);
+}
+
+.login-header h2{
+    margin-bottom:8px;
+    font-size:2rem;
+    font-weight:700;
+    color:#1f2937;
+}
+
+.login-header p{
+    margin:0;
+    color:#6b7280;
+    font-size:.95rem;
+    line-height:1.5;
+}
+
+/* ===================================
+   Labels
+=================================== */
+
+.login-card .form-label{
+    font-weight:600;
+    color:#374151;
+    margin-bottom:8px;
+}
+
+/* ===================================
+   Inputs
+=================================== */
+
+.login-card .form-control{
+    height:48px;
+    border-radius:10px;
+    border:1px solid #d1d5db;
+    padding:0 14px;
+    transition:.2s;
+}
+
+.login-card .form-control:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 0 .2rem rgba(37,99,235,.15);
+}
+
+.login-card .form-control::placeholder{
+    color:#9ca3af;
+}
+
+/* ===================================
+   Button
+=================================== */
+
+.login-btn{
+    width:100%;
+    height:48px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.2s;
+}
+
+.login-btn:hover:not(:disabled){
+    transform:translateY(-2px);
+}
+
+.login-btn:disabled{
+    cursor:not-allowed;
+}
+
+/* ===================================
+   Responsive
+=================================== */
+
+@media (max-width:576px){
+
+    .login-page{
+        padding:20px;
+    }
+
+    .login-card{
+        padding:28px 24px;
+    }
+
+    .login-logo{
+        width:64px;
+        height:64px;
+        font-size:26px;
+    }
+
+    .login-header h2{
+        font-size:1.7rem;
+    }
+}

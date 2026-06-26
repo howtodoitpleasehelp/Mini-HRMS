@@ -1,0 +1,364 @@
+/* ===================================
+   Salary Page
+=================================== */
+
+.salary-page {
+    min-height: calc(100vh - 75px);
+    background: #f8fafc;
+    padding: 24px;
+}
+
+/* ===================================
+   Container
+=================================== */
+
+.salary-container {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.05);
+}
+
+/* ===================================
+   Header
+=================================== */
+
+.salary-header {
+    margin-bottom: 28px;
+}
+
+.salary-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.salary-subtitle {
+    margin-top: 6px;
+    color: #6b7280;
+    font-size: .95rem;
+}
+
+/* ===================================
+   Shared Card Style
+=================================== */
+
+.salary-form,
+.salary-table {
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,.05);
+    margin-bottom: 30px;
+}
+
+.salary-form .card-header,
+.salary-table .card-header {
+    background: #f8fafc;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 18px 24px;
+}
+
+.salary-form .card-header h5,
+.salary-table .card-header h5 {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.salary-form .card-body,
+.salary-table .card-body {
+    padding: 24px;
+}
+
+/* ===================================
+   Labels
+=================================== */
+
+.salary-form .form-label {
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+.required::after {
+    content: " *";
+    color: #dc2626;
+}
+
+/* ===================================
+   Inputs
+=================================== */
+
+.salary-form .form-control,
+.salary-form .form-select {
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    padding: 10px 14px;
+    transition: .2s;
+}
+
+.salary-form .form-control:hover,
+.salary-form .form-select:hover {
+    border-color: #9ca3af;
+}
+
+.salary-form .form-control:focus,
+.salary-form .form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 .2rem rgba(37,99,235,.15);
+}
+
+.salary-form .invalid-feedback {
+    font-size: .82rem;
+}
+
+/* ===================================
+   Salary Summary
+=================================== */
+
+.salary-summary {
+    margin: 25px 0;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #d1fae5;
+    background: linear-gradient(135deg,#ecfdf5,#f0fdf4);
+}
+
+.salary-summary small {
+    display: block;
+    color: #047857;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+.salary-summary h3 {
+    margin: 8px 0 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #065f46;
+}
+
+/* ===================================
+   Buttons
+=================================== */
+
+.salary-form .btn {
+    min-width: 150px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.salary-form .btn:hover {
+    transform: translateY(-2px);
+}
+
+.salary-form .btn-primary {
+    box-shadow: 0 6px 14px rgba(37,99,235,.18);
+}
+
+/* ===================================
+   Table
+=================================== */
+
+.salary-table table {
+    margin: 0;
+}
+
+.salary-table thead {
+    background: #1f2937;
+    color: white;
+}
+
+.salary-table thead th {
+    padding: 15px;
+    border: none;
+    white-space: nowrap;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.salary-table tbody td {
+    padding: 15px;
+    border-color: #eef2f7;
+    vertical-align: middle;
+}
+
+.salary-table tbody tr {
+    transition: .2s;
+}
+
+.salary-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* ===================================
+   Currency Columns
+=================================== */
+
+.salary-amount {
+    text-align: right;
+    font-weight: 600;
+    color: #475569;
+    white-space: nowrap;
+}
+
+.net-salary {
+    text-align: right;
+    font-weight: 700;
+    color: #16a34a;
+    white-space: nowrap;
+}
+
+/* ===================================
+   Empty State
+=================================== */
+
+.salary-table tbody td[colspan] {
+    padding: 45px;
+    text-align: center;
+    color: #6b7280;
+}
+
+/* ===================================
+   Action Buttons
+=================================== */
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.icon-btn {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: .2s;
+    font-size: 15px;
+}
+
+.edit-btn {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.edit-btn:hover {
+    background: #f59e0b;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.icon-btn:active {
+    transform: scale(.95);
+}
+
+/* ===================================
+   Responsive
+=================================== */
+
+@media (max-width:992px){
+
+    .salary-page{
+        padding:20px;
+    }
+
+    .salary-container{
+        padding:24px;
+    }
+
+    .salary-title{
+        font-size:1.75rem;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .salary-page{
+        padding:16px;
+    }
+
+    .salary-container{
+        padding:20px;
+        border-radius:14px;
+    }
+
+    .salary-title{
+        font-size:1.5rem;
+    }
+
+    .salary-subtitle{
+        font-size:.9rem;
+    }
+
+    .salary-form .card-body,
+    .salary-table .card-body{
+        padding:18px;
+    }
+
+    .salary-summary{
+        text-align:center;
+    }
+
+    .salary-summary h3{
+        font-size:1.75rem;
+    }
+
+    .salary-form .btn{
+        width:100%;
+    }
+
+    .salary-form .d-flex{
+        flex-direction:column;
+    }
+
+    .action-buttons{
+        flex-direction:column;
+    }
+
+}
+
+@media (max-width:576px){
+
+    .salary-page{
+        padding:12px;
+    }
+
+    .salary-container{
+        padding:16px;
+        border-radius:12px;
+    }
+
+    .salary-title{
+        font-size:1.3rem;
+    }
+
+    .salary-table thead th,
+    .salary-table tbody td{
+        padding:10px;
+        font-size:.85rem;
+    }
+
+}
